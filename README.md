@@ -51,7 +51,9 @@ El algoritmo implementa una **Máquina de Estados Finitos (FSM)** junto a un con
 
 En el siguiente video se muestra la plataforma móvil en funcionamiento ejecutando las pruebas de desplazamiento y respuesta ante comandos y obstáculos:
 
-<!-- ARRASTRA TU VIDEO .mp4 AQUÍ AL EDITAR EN LA WEB DE GITHUB Y BORRA ESTA LÍNEA -->
+
+https://github.com/user-attachments/assets/b1a118be-fb22-44d9-a2ee-aefc5d2d5129
+
 
 ## 📚 Bibliotecas Requeridas (Arduino IDE)
 
